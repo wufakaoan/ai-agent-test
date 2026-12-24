@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>欢迎使用 - Lima 虚拟机</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Microsoft YaHei", "PingFang SC", -apple-system, sans-serif;
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 16px;
+      padding: 48px 40px;
+      max-width: 640px;
+      width: 100%;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(8px);
+    }
+    h1 { font-size: 32px; margin-bottom: 8px; letter-spacing: 1px; }
+    .sub { color: #a8c6ff; font-size: 15px; margin-bottom: 28px; }
+    .divider { height: 1px; background: rgba(255,255,255,.2); margin: 0 0 24px; }
+    ul { list-style: none; }
+    li { padding: 10px 0; border-bottom: 1px dashed rgba(255,255,255,.12); font-size: 15px; }
+    li:last-child { border-bottom: 0; }
+    code {
+      background: rgba(0, 0, 0, 0.35);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: Consolas, Monaco, monospace;
+      color: #ffd479;
+    }
+    .foot { margin-top: 28px; font-size: 13px; color: #9db8e8; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎉 欢迎使用</h1>
+    <p class="sub">Lima 虚拟机 · Nginx 静态站点</p>
+    <div class="divider"></div>
+    <ul>
+      <li>站点根目录：<code>/home/lima.linux/nginx/uploads</code></li>
+      <li>当前页面：<code>/test7/index.html</code></li>
+      <li>访问地址：<code>http://localhost/test7/</code></li>
+      <li>运行环境：<code>Ubuntu on Lima (qemu, x86_64)</code></li>
+    </ul>
+    <p class="foot">把文件放进 uploads 目录即可通过浏览器访问 · Lima VM</p>
+  </div>
+</body>
+</html>

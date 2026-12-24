@@ -1,0 +1,43 @@
+[project]
+name = "ai-agent-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "wufakaoan", email = "16622979269@163.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "alibabacloud-bailian20231229==1.8.2",
+    "bs4>=0.0.2",
+    "cryptography>=50.0.2",
+    "dashscope>=2.1.1",
+    "langchain>=1.4.7",
+    "langchain-classic>=1.0.8",
+    "langchain-experimental>=0.4.2",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-ollama>=1.1.0",
+    "langchain-openai>=1.7.3",
+    "langgraph>=1.2.19",
+    "langgraph-checkpoint-mongodb>=0.5.1",
+    "langgraph-checkpoint-redis>=0.6.0",
+    "openai>=3.41.0",
+    "paramiko>=5.1.0",
+    "pydantic>=2.14.1",
+    "pymysql>=1.2.4",
+    "selenium>=4.54.0",
+    "setuptools>=84.2.1",
+    "sshtunnel>=0.5.1",
+    "undetected-chromedriver>=3.5.5",
+]
+
+[project.scripts]
+ai-agent-test = "ai_agent_test:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple/"
+default = true
